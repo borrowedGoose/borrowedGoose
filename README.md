@@ -2,42 +2,63 @@
   <img src="./assets/banner.svg" width="100%" alt="borrowedgoose"/>
 </div>
 
-### hey, i'm amogh.
+<br>
 
-cs undergrad from bangalore.
+## Amogh Rao
 
-currently getting cooked by rust. interested in distributed
-systems, operating systems and infrastructure.
+CS undergrad based in Bangalore. Interested in distributed systems,
+operating systems and infrastructure.
 
-used to build web apps. got bored.
-now i want to know how the stuff underneath them works.
+I like computers more when there isn't a browser involved.
 
-### currently
+<br>
 
-- learning rust
-- getting comfortable with linux internals
-- trying to use neovim like a normal person
-- preparing for GATE 2028
-- working towards my first proper open-source contribution
+<table width="100%">
+<tr>
+<td valign="top" width="50%">
 
-### setup
+### Interests
 
-|          |                  |
-| -------- | ---------------- |
-| machine  | macbook air      |
-| os       | macOS + linux VM |
-| editor   | neovim           |
-| shell    | zsh / bash       |
-| language | rust             |
+- Distributed systems
+- Systems programming
+- Storage engines
+- Networking
+- Infrastructure & reliability
 
-### other things
+</td>
+<td valign="top" width="50%">
 
-i'm particularly interested in how distributed systems
-deal with failures, concurrency and consistency.
+### Environment
 
-still have a lot to learn. this github is mostly going
-to be a record of that.
+```text
+languages   Rust, Go, C
+editor      Neovim
+os          Linux, macOS
+shell       zsh, bash
+```
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/borrowedgoose/borrowedgoose/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/borrowedgoose/borrowedgoose/output/snake.svg">
+  <img alt="Contribution graph"
+    src="https://raw.githubusercontent.com/borrowedgoose/borrowedgoose/output/snake.svg"
+    width="100%">
+</picture>
+
+<br>
 
 ---
 
-<sub>the goose is not mine. i borrowed it.</sub>
+<div align="center">
+  <sub>the goose was borrowed.</sub>
+</div>
