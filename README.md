@@ -1,16 +1,43 @@
-## Hi there 👋
+<div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="borrowedgoose"/>
+</div>
 
-<!--
-**borrowedGoose/borrowedGoose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### hey, i'm amogh.
 
-Here are some ideas to get you started:
+cs undergrad from bangalore.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+currently getting cooked by rust. interested in distributed
+systems, operating systems and infrastructure.
+
+used to build web apps. got bored.
+now i want to know how the stuff underneath them works.
+
+### currently
+
+- learning rust
+- getting comfortable with linux internals
+- trying to use neovim like a normal person
+- preparing for GATE 2028
+- working towards my first proper open-source contribution
+
+### setup
+
+|          |                  |
+| -------- | ---------------- |
+| machine  | macbook air      |
+| os       | macOS + linux VM |
+| editor   | neovim           |
+| shell    | zsh / bash       |
+| language | rust             |
+
+### other things
+
+i'm particularly interested in how distributed systems
+deal with failures, concurrency and consistency.
+
+still have a lot to learn. this github is mostly going
+to be a record of that.
+
+---
+
+<sub>the goose is not mine. i borrowed it.</sub>
